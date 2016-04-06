@@ -12,8 +12,6 @@
 ###这是一个选择框
 >**请问***一言不合，就_______*中，填什么？
 ##Todo list
-- [x] Server Socket
-- [x] Client Socket
-- [x] 翻车
+- [ ] 翻车
 - [x] 开车
 

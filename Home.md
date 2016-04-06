@@ -2,7 +2,6 @@
 **赵明阳**我是来试试写markdown的
 _**性别**:男
 _**学校**:同济大学
-_**生日**:*1995/5/10*
+_**生日**:*`1995/5/10`*
 
->这是我们的[主页] 哈哈哈哈
-(https://github.com/2016-Software-Reuse-Group-7/course-teamwork-1/wiki/Home/)
+>这是我们的[主页] 哈哈哈哈 

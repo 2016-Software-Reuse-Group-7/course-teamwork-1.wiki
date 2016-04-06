@@ -4,4 +4,4 @@ _**性别**:男
 _**学校**:同济大学
 _**生日**:*`1995/5/10`*
 
->这是我们的[主页] 哈哈哈哈 
+>这是我们的[主页](https://github.com/2016-Software-Reuse-Group-7/course-teamwork-1/wiki/Home/) 哈哈哈哈 
